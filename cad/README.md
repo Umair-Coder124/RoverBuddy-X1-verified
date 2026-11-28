@@ -41,6 +41,16 @@ A desktop CAD check reopened 24 individual STEP files for the chassis, battery, 
 
 Manufacturer drawings to compare: [ROBOTIS XM430](https://en.robotis.com/service/selection_guide.php), [Hitec D645MW](https://www.hiteccs.com/public/uploads/data_sheet/HCS_D645MW_Specsheetv2.2_102-1729815560.pdf), [500 mm camera cable](https://www.adafruit.com/product/5820).
 
+## November 28 fitting notes
+
+- The pan yoke was checked against the pan servo at seven angles from −180° to +180°. There was no solid overlap at those sampled positions, but clearance remained 0.3 mm. This is still too little information to choose a manufacturing tolerance.
+- The head shell was checked against the tilt yoke at −30°, −15°, 0°, +15° and +30°. The smallest gap was about 5.68 mm. These checks cover only the two named solids and assumed pivot axes. The cable, fasteners and complete moving assembly still need checking.
+- The front-left wheel hub and nine rollers measure about 60 mm across and 26 mm wide. The [DFRobot right wheel](https://www.dfrobot.com/product-2269.html) specification gives 60 mm diameter and 30.62 mm thickness. Check the matching left wheel and the actual mounting offset, then allow for the 4.62 mm extra width before finalizing the cradle and chassis.
+- All four modeled motor shafts, couplings and wheel hubs touch their adjacent parts without solid overlap. The coupling measures 27.28 × 6.71 × 6.71 mm in CAD, matching the listed coupling length and diameter. The real shaft profile and fastening method still have to be compared.
+- Both modeled neck bolts have 0.2 mm clearance to their respective brackets. Check the actual bolt head, thread engagement, nut and hole sizes before fabrication. The selected pan screws and pivot hardware also need a complete stack fit check.
+
+The earlier cable route was 342 mm. With a 500 mm cable, 158 mm remains for bends, plugs and slack; the current STEP still has no cable to check through movement.
+
 ## What changed and what needs checking
 
 - The tilt mount has space modeled for two 6 × 10 × 3 mm bearings.
