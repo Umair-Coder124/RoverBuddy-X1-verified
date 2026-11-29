@@ -51,6 +51,30 @@ Manufacturer drawings to compare: [ROBOTIS XM430](https://en.robotis.com/service
 
 The earlier cable route was 342 mm. With a 500 mm cable, 158 mm remains for bends, plugs and slack; the current STEP still has no cable to check through movement.
 
+## November 29 fit study
+
+Assisted desktop checks used the existing STEP parts. The physical parts and the Onshape assembly still need checking.
+
+### Wheels and chassis
+
+The 30.62 mm supplier wheel was represented by a solid 60 mm diameter envelope at each wheel hub. The extra 4.62 mm was placed in three different ways because the actual hub offset is not yet known.
+
+| Extra width placement | Chassis gap | Motor cradle gap |
+| --- | ---: | ---: |
+| Split equally | 0.69 mm | 2.69 mm |
+| All toward the chassis | Overlap | 0.38 mm |
+| All away from the chassis | 3.00 mm | 5.00 mm |
+
+All four corners gave the same results in the model. Check the actual wheel coupling depth and mounting offset before changing the chassis or moving the motor mounts. The outer position is a possible clearance solution if the shaft and coupling still engage correctly.
+
+### Pan mount
+
+A temporary 1 mm and 2 mm upward movement of the yoke and hub was compared with the existing pose at seven pan angles. The smallest servo-to-yoke gap changed from 0.3 mm to 1.3 mm and 2.3 mm respectively. The hub-to-servo gap also changed, so an actual spacer or mount revision would require a new coupling and fastener fit check.
+
+### Cable route
+
+The earlier cable loop was planned at a 45 mm radius and a height of 193 mm. A circle at this location had a minimum distance of 7 mm from the selected surrounding solids. This is a reference line check only. The actual ribbon, connector positions, end routes and twisting during head movement are still missing from the latest STEP. Keep the 500 mm cable as the test candidate.
+
 ## What changed and what needs checking
 
 - The tilt mount has space modeled for two 6 × 10 × 3 mm bearings.
